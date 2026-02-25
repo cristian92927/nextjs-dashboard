@@ -1,13 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  webpack(config) {
-    config.resolve.alias = {
-      ...(config.resolve.alias || {}),
-      "@": require("path").resolve(__dirname),
-    };
-    return config;
-  },
+  // configuración limpia, sin webpack
 };
 
 export default nextConfig;
